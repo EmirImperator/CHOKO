@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Личный Кабинет | Brainrot</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="login-container" class="container">
+        <h1>Вход в Brainrot Кабинет</h1>
+        <form id="login-form">
+            <label for="username">Логин:</label>
+            <input type="text" id="username" name="username" required>
+
+            <label for="password">Пароль:</label>
+            <input type="password" id="password" name="password" required>
+
+            <button type="submit">Войти</button>
+            <p id="error-message" class="error-message"></p>
+        </form>
+    </div>
+
+    <div id="cabinet-container" class="container hidden">
+        <header>
+            <h1 class="welcome-title">Добро пожаловать, <span id="user-name-display"></span>!</h1>
+            <button id="logout-button">Выйти</button>
+        </header>
+
+        <main>
+            <section class="user-info">
+                <h2>Панель Управления</h2>
+                <p>Email: <span id="user-email-display"></span></p>
+                </section>
+            
+            <hr>
+
+            <section class="brainrot-store">
+                <h2>🧠 Магазин Брэинротов</h2>
+                <div class="store-grid">
+                    <div class="brainrot-item">
+                        <h3>Skibidi Toilet Lore</h3>
+                        <img src="https://i.ytimg.com/vi/Hxw0nlJCjo8/maxresdefault.jpg" alt="Изображение Skibidi Toilet" class="item-image"> 
+                        
+                        <p class="info">Краткая информация: Бесконечные приключения в канализации.</p>
+                        <p class="price">Цена: **9.99** **BRC** (Brainrot Coin)</p>
+                        
+                        <button class="buy-button" data-item="skibidi">Купить</button> 
+                        
+                    </div>
+                    <div class="brainrot-item">
+                        <h3>Sigma Grindset</h3>
+                        <img src="https://avatars.mds.yandex.net/i?id=1ff0c405e5b9f1bf92c0123d528e671b_l-4575945-images-thumbs&n=13" alt="Изображение Sigma Grindset" class="item-image"> 
+                        
+                        <p class="info">Краткая информация: Улучшение вашего "Сигма-статуса".</p>
+                        <p class="price">Цена: **19.99** **BRC**</p>
+
+                        <button class="buy-button" data-item="sigma">Купить</button> 
+
+                    </div>
+                    </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
